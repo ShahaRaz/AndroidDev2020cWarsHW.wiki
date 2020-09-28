@@ -15,7 +15,7 @@ fetched location while the game played on
 
 
 
-showing all top results on the map with tags. (last tapped game is in orange, and all others in blue 
+showing all top results on the map with tags. (last tapped game is in orange, and all others in blue)
 
 
 
